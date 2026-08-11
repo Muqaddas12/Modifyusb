@@ -101,23 +101,33 @@ CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.s"
 	C:\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Modifyusb\src\UsbDeviceManager.cpp -o CMakeFiles\UsbPortToggle.dir\src\UsbDeviceManager.cpp.s
 
-CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj: CMakeFiles/UsbPortToggle.dir/flags.make
-CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj: D:/Modifyusb/src/UsbPortToggle.rc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Modifyusb\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building RC object CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj"
-	C:\mingw64\bin\windres.exe -O coff $(RC_DEFINES) $(RC_INCLUDES) $(RC_FLAGS) D:\Modifyusb\src\UsbPortToggle.rc CMakeFiles\UsbPortToggle.dir\src\UsbPortToggle.rc.obj
+CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj: CMakeFiles/UsbPortToggle.dir/flags.make
+CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj: CMakeFiles/UsbPortToggle.dir/includes_CXX.rsp
+CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj: D:/Modifyusb/src/GamerSection.cpp
+CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj: CMakeFiles/UsbPortToggle.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Modifyusb\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj"
+	C:\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj -MF CMakeFiles\UsbPortToggle.dir\src\GamerSection.cpp.obj.d -o CMakeFiles\UsbPortToggle.dir\src\GamerSection.cpp.obj -c D:\Modifyusb\src\GamerSection.cpp
+
+CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.i"
+	C:\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Modifyusb\src\GamerSection.cpp > CMakeFiles\UsbPortToggle.dir\src\GamerSection.cpp.i
+
+CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.s"
+	C:\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Modifyusb\src\GamerSection.cpp -o CMakeFiles\UsbPortToggle.dir\src\GamerSection.cpp.s
 
 # Object files for target UsbPortToggle
 UsbPortToggle_OBJECTS = \
 "CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj" \
 "CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.obj" \
-"CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj"
+"CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj"
 
 # External object files for target UsbPortToggle
 UsbPortToggle_EXTERNAL_OBJECTS =
 
 UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj
 UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.obj
-UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj
+UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
 UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/build.make
 UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/linkLibs.rsp
 UsbPortToggle.exe: CMakeFiles/UsbPortToggle.dir/objects1.rsp

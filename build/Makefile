@@ -128,6 +128,30 @@ UsbPortToggle/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\UsbPortToggle.dir\build.make CMakeFiles/UsbPortToggle.dir/build
 .PHONY : UsbPortToggle/fast
 
+src/GamerSection.obj: src/GamerSection.cpp.obj
+.PHONY : src/GamerSection.obj
+
+# target to build an object file
+src/GamerSection.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UsbPortToggle.dir\build.make CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
+.PHONY : src/GamerSection.cpp.obj
+
+src/GamerSection.i: src/GamerSection.cpp.i
+.PHONY : src/GamerSection.i
+
+# target to preprocess a source file
+src/GamerSection.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UsbPortToggle.dir\build.make CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.i
+.PHONY : src/GamerSection.cpp.i
+
+src/GamerSection.s: src/GamerSection.cpp.s
+.PHONY : src/GamerSection.s
+
+# target to generate assembly for a file
+src/GamerSection.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UsbPortToggle.dir\build.make CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.s
+.PHONY : src/GamerSection.cpp.s
+
 src/UsbDeviceManager.obj: src/UsbDeviceManager.cpp.obj
 .PHONY : src/UsbDeviceManager.obj
 
@@ -151,14 +175,6 @@ src/UsbDeviceManager.s: src/UsbDeviceManager.cpp.s
 src/UsbDeviceManager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\UsbPortToggle.dir\build.make CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.s
 .PHONY : src/UsbDeviceManager.cpp.s
-
-src/UsbPortToggle.obj: src/UsbPortToggle.rc.obj
-.PHONY : src/UsbPortToggle.obj
-
-# target to build an object file
-src/UsbPortToggle.rc.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\UsbPortToggle.dir\build.make CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj
-.PHONY : src/UsbPortToggle.rc.obj
 
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
@@ -193,10 +209,12 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... UsbPortToggle
+	@echo ... src/GamerSection.obj
+	@echo ... src/GamerSection.i
+	@echo ... src/GamerSection.s
 	@echo ... src/UsbDeviceManager.obj
 	@echo ... src/UsbDeviceManager.i
 	@echo ... src/UsbDeviceManager.s
-	@echo ... src/UsbPortToggle.obj
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s

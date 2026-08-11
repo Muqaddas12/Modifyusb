@@ -1,7 +1,8 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj"
+  "CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj.d"
   "CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.obj"
   "CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.obj.d"
-  "CMakeFiles/UsbPortToggle.dir/src/UsbPortToggle.rc.obj"
   "CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj"
   "CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj.d"
   "UsbPortToggle.exe"
@@ -11,6 +12,6 @@ file(REMOVE_RECURSE
 )
 
 # Per-language clean rules from dependency scanning.
-foreach(lang CXX RC)
+foreach(lang CXX)
   include(CMakeFiles/UsbPortToggle.dir/cmake_clean_${lang}.cmake OPTIONAL)
 endforeach()

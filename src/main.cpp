@@ -2,6 +2,7 @@
 #include <commctrl.h>
 
 #include "UsbDeviceManager.h"
+#include "GamerSection.h"
 
 #include <string>
 
@@ -13,10 +14,16 @@ constexpr int IdDeviceList = 1001;
 constexpr int IdRefresh = 1002;
 constexpr int IdStatus = 1003;
 
+constexpr int IdUsbSection = 1004;
+constexpr int IdGamerSection = 1005;
+
 UsbDeviceManager g_devices;
 
 HWND g_list = nullptr;
 HWND g_status = nullptr;
+
+HWND g_usbButton = nullptr;
+HWND g_gamerButton = nullptr;
 
 bool g_refreshing = false;
 
@@ -61,7 +68,82 @@ std::wstring ToWide(const std::string& value)
 
 
 // ============================================================
-// Update status text
+// Show USB Section
+// ============================================================
+
+void ShowUsbSection()
+{
+    // USB controls
+    if (g_list)
+        ShowWindow(g_list, SW_SHOW);
+
+    if (g_status)
+        ShowWindow(g_status, SW_SHOW);
+
+    if (g_usbButton)
+        EnableWindow(g_usbButton, FALSE);
+
+    if (g_gamerButton)
+        EnableWindow(g_gamerButton, TRUE);
+
+    HWND refreshButton =
+        GetDlgItem(
+            GetParent(g_list),
+            IdRefresh);
+
+    if (refreshButton)
+        ShowWindow(refreshButton, SW_SHOW);
+
+    // Gamer section
+    GamerSection_Hide();
+}
+
+
+// ============================================================
+// Show Gamer Section
+// ============================================================
+
+void ShowGamerSection(HWND window)
+{
+    // USB controls
+    if (g_list)
+        ShowWindow(g_list, SW_HIDE);
+
+    if (g_status)
+        ShowWindow(g_status, SW_HIDE);
+
+    HWND refreshButton =
+        GetDlgItem(
+            window,
+            IdRefresh);
+
+    if (refreshButton)
+        ShowWindow(refreshButton, SW_HIDE);
+
+    // Buttons
+    if (g_usbButton)
+        EnableWindow(g_usbButton, TRUE);
+
+    if (g_gamerButton)
+        EnableWindow(g_gamerButton, FALSE);
+
+    // Gamer section
+    GamerSection_Show();
+
+    RECT rect{};
+
+    GetClientRect(
+        window,
+        &rect);
+
+    GamerSection_Resize(
+        rect.right - rect.left,
+        rect.bottom - rect.top);
+}
+
+
+// ============================================================
+// Update status
 // ============================================================
 
 void UpdateStatusText()
@@ -83,7 +165,7 @@ void UpdateStatusText()
 
 
 // ============================================================
-// Refresh List
+// Refresh USB list
 // ============================================================
 
 void RefreshList()
@@ -95,7 +177,8 @@ void RefreshList()
 
     g_devices.Refresh();
 
-    ListView_DeleteAllItems(g_list);
+    ListView_DeleteAllItems(
+        g_list);
 
 
     const auto& devices =
@@ -126,10 +209,6 @@ void RefreshList()
             ToWide(device.status);
 
 
-        // ----------------------------------------------------
-        // First column
-        // ----------------------------------------------------
-
         LVITEMW item{};
 
         item.mask =
@@ -157,10 +236,6 @@ void RefreshList()
             continue;
 
 
-        // ----------------------------------------------------
-        // VID:PID
-        // ----------------------------------------------------
-
         ListView_SetItemText(
             g_list,
             row,
@@ -168,10 +243,6 @@ void RefreshList()
             const_cast<wchar_t*>(
                 vidPid.c_str()));
 
-
-        // ----------------------------------------------------
-        // Hub
-        // ----------------------------------------------------
 
         ListView_SetItemText(
             g_list,
@@ -181,10 +252,6 @@ void RefreshList()
                 hub.c_str()));
 
 
-        // ----------------------------------------------------
-        // Port
-        // ----------------------------------------------------
-
         ListView_SetItemText(
             g_list,
             row,
@@ -193,10 +260,6 @@ void RefreshList()
                 port.c_str()));
 
 
-        // ----------------------------------------------------
-        // State
-        // ----------------------------------------------------
-
         ListView_SetItemText(
             g_list,
             row,
@@ -204,10 +267,6 @@ void RefreshList()
             const_cast<wchar_t*>(
                 status.c_str()));
 
-
-        // ----------------------------------------------------
-        // Checkbox
-        // ----------------------------------------------------
 
         ListView_SetCheckState(
             g_list,
@@ -234,7 +293,6 @@ void ResizeControls(HWND window)
         window,
         &rect);
 
-
     const int width =
         rect.right - rect.left;
 
@@ -243,7 +301,35 @@ void ResizeControls(HWND window)
 
 
     // --------------------------------------------------------
-    // Refresh button
+    // Navigation buttons
+    // --------------------------------------------------------
+
+    if (g_usbButton)
+    {
+        MoveWindow(
+            g_usbButton,
+            14,
+            40,
+            150,
+            30,
+            TRUE);
+    }
+
+
+    if (g_gamerButton)
+    {
+        MoveWindow(
+            g_gamerButton,
+            170,
+            40,
+            150,
+            30,
+            TRUE);
+    }
+
+
+    // --------------------------------------------------------
+    // Refresh
     // --------------------------------------------------------
 
     HWND refreshButton =
@@ -251,13 +337,12 @@ void ResizeControls(HWND window)
             window,
             IdRefresh);
 
-
     if (refreshButton)
     {
         MoveWindow(
             refreshButton,
             width - 120,
-            18,
+            40,
             100,
             30,
             TRUE);
@@ -265,7 +350,7 @@ void ResizeControls(HWND window)
 
 
     // --------------------------------------------------------
-    // List
+    // USB List
     // --------------------------------------------------------
 
     if (g_list)
@@ -273,9 +358,9 @@ void ResizeControls(HWND window)
         MoveWindow(
             g_list,
             14,
-            70,
+            80,
             width - 28,
-            height - 110,
+            height - 120,
             TRUE);
     }
 
@@ -294,6 +379,15 @@ void ResizeControls(HWND window)
             22,
             TRUE);
     }
+
+
+    // --------------------------------------------------------
+    // Gamer section
+    // --------------------------------------------------------
+
+    GamerSection_Resize(
+        width,
+        height);
 }
 
 
@@ -336,6 +430,50 @@ LRESULT CALLBACK WindowProc(
 
 
         // ----------------------------------------------------
+        // USB Section button
+        // ----------------------------------------------------
+
+        g_usbButton =
+            CreateWindowW(
+                L"BUTTON",
+                L"USB Device Control",
+                WS_CHILD |
+                WS_VISIBLE |
+                BS_PUSHBUTTON,
+                14,
+                40,
+                150,
+                30,
+                window,
+                reinterpret_cast<HMENU>(
+                    IdUsbSection),
+                nullptr,
+                nullptr);
+
+
+        // ----------------------------------------------------
+        // Gamer Section button
+        // ----------------------------------------------------
+
+        g_gamerButton =
+            CreateWindowW(
+                L"BUTTON",
+                L"Gamer Section",
+                WS_CHILD |
+                WS_VISIBLE |
+                BS_PUSHBUTTON,
+                170,
+                40,
+                150,
+                30,
+                window,
+                reinterpret_cast<HMENU>(
+                    IdGamerSection),
+                nullptr,
+                nullptr);
+
+
+        // ----------------------------------------------------
         // Refresh button
         // ----------------------------------------------------
 
@@ -346,7 +484,7 @@ LRESULT CALLBACK WindowProc(
             WS_VISIBLE |
             BS_PUSHBUTTON,
             760,
-            18,
+            40,
             100,
             30,
             window,
@@ -357,7 +495,7 @@ LRESULT CALLBACK WindowProc(
 
 
         // ----------------------------------------------------
-        // ListView
+        // USB ListView
         // ----------------------------------------------------
 
         g_list =
@@ -370,7 +508,7 @@ LRESULT CALLBACK WindowProc(
                 LVS_REPORT |
                 LVS_SINGLESEL,
                 14,
-                70,
+                80,
                 850,
                 400,
                 window,
@@ -393,10 +531,6 @@ LRESULT CALLBACK WindowProc(
         }
 
 
-        // ----------------------------------------------------
-        // ListView style
-        // ----------------------------------------------------
-
         ListView_SetExtendedListViewStyle(
             g_list,
             LVS_EX_FULLROWSELECT |
@@ -415,8 +549,6 @@ LRESULT CALLBACK WindowProc(
             LVCF_WIDTH;
 
 
-        // Device
-
         column.pszText =
             const_cast<wchar_t*>(
                 L"Device");
@@ -429,8 +561,6 @@ LRESULT CALLBACK WindowProc(
             0,
             &column);
 
-
-        // VID:PID
 
         column.pszText =
             const_cast<wchar_t*>(
@@ -445,8 +575,6 @@ LRESULT CALLBACK WindowProc(
             &column);
 
 
-        // Hub
-
         column.pszText =
             const_cast<wchar_t*>(
                 L"Hub");
@@ -460,8 +588,6 @@ LRESULT CALLBACK WindowProc(
             &column);
 
 
-        // Port
-
         column.pszText =
             const_cast<wchar_t*>(
                 L"Port");
@@ -474,8 +600,6 @@ LRESULT CALLBACK WindowProc(
             3,
             &column);
 
-
-        // State
 
         column.pszText =
             const_cast<wchar_t*>(
@@ -512,9 +636,37 @@ LRESULT CALLBACK WindowProc(
 
 
         // ----------------------------------------------------
-        // Initial scan
+        // Create Gamer Section
         // ----------------------------------------------------
 
+        if (!GamerSection_Create(window))
+        {
+            MessageBoxW(
+                window,
+                L"Could not create Gamer Section.",
+                L"USB Port Toggle",
+                MB_ICONERROR |
+                MB_OK);
+        }
+
+
+        // Gamer section is hidden initially.
+        GamerSection_Hide();
+
+
+        // USB is the initial section.
+        if (g_usbButton)
+            EnableWindow(
+                g_usbButton,
+                FALSE);
+
+        if (g_gamerButton)
+            EnableWindow(
+                g_gamerButton,
+                TRUE);
+
+
+        // Initial USB scan
         RefreshList();
 
         return 0;
@@ -533,28 +685,94 @@ LRESULT CALLBACK WindowProc(
 
 
     // ========================================================
-    // BUTTON
+    // BUTTONS
     // ========================================================
 
     case WM_COMMAND:
+    {
+        const int command =
+            LOWORD(wParam);
 
-        if (LOWORD(wParam) ==
+
+        // ----------------------------------------------------
+        // USB Device Control
+        // ----------------------------------------------------
+
+        if (command ==
+            IdUsbSection)
+        {
+            GamerSection_Hide();
+
+            if (g_list)
+                ShowWindow(
+                    g_list,
+                    SW_SHOW);
+
+            if (g_status)
+                ShowWindow(
+                    g_status,
+                    SW_SHOW);
+
+
+            HWND refreshButton =
+                GetDlgItem(
+                    window,
+                    IdRefresh);
+
+            if (refreshButton)
+                ShowWindow(
+                    refreshButton,
+                    SW_SHOW);
+
+
+            if (g_usbButton)
+                EnableWindow(
+                    g_usbButton,
+                    FALSE);
+
+            if (g_gamerButton)
+                EnableWindow(
+                    g_gamerButton,
+                    TRUE);
+
+            return 0;
+        }
+
+
+        // ----------------------------------------------------
+        // Gamer Section
+        // ----------------------------------------------------
+
+        if (command ==
+            IdGamerSection)
+        {
+            ShowGamerSection(window);
+
+            return 0;
+        }
+
+
+        // ----------------------------------------------------
+        // Refresh
+        // ----------------------------------------------------
+
+        if (command ==
             IdRefresh)
         {
             RefreshList();
+
+            return 0;
         }
 
         return 0;
+    }
 
 
     // ========================================================
-    // DEVICE CONNECT / DISCONNECT
+    // USB DEVICE CHANGE
     // ========================================================
 
     case WM_DEVICECHANGE:
-
-        // Give Windows time to finish
-        // adding/removing the device.
 
         SetTimer(
             window,
@@ -584,7 +802,7 @@ LRESULT CALLBACK WindowProc(
 
 
     // ========================================================
-    // LISTVIEW NOTIFICATION
+    // LISTVIEW
     // ========================================================
 
     case WM_NOTIFY:
@@ -628,14 +846,6 @@ LRESULT CALLBACK WindowProc(
         }
 
 
-        if (change->iItem < 0)
-            break;
-
-
-        // ----------------------------------------------------
-        // Make sure this is actually a checkbox change
-        // ----------------------------------------------------
-
         const UINT oldState =
             (change->uOldState &
              LVIS_STATEIMAGEMASK) >> 12;
@@ -649,9 +859,9 @@ LRESULT CALLBACK WindowProc(
             break;
 
 
-        // ----------------------------------------------------
-        // Device index
-        // ----------------------------------------------------
+        if (change->iItem < 0)
+            break;
+
 
         const int index =
             static_cast<int>(
@@ -671,17 +881,11 @@ LRESULT CALLBACK WindowProc(
         }
 
 
-        // ----------------------------------------------------
-        // Requested state
-        // ----------------------------------------------------
-
         const bool requestedEnabled =
             ListView_GetCheckState(
                 g_list,
                 change->iItem) != FALSE;
 
-
-        // No change needed
 
         if (requestedEnabled ==
             devices[index].enabled)
@@ -689,10 +893,6 @@ LRESULT CALLBACK WindowProc(
             break;
         }
 
-
-        // ----------------------------------------------------
-        // Enable / disable
-        // ----------------------------------------------------
 
         std::string error;
 
@@ -710,8 +910,6 @@ LRESULT CALLBACK WindowProc(
                 MB_OK);
         }
 
-
-        // Re-read actual state from Windows
 
         RefreshList();
 
@@ -751,10 +949,6 @@ int WINAPI WinMain(
     LPSTR,
     int showCommand)
 {
-    // --------------------------------------------------------
-    // Initialize Common Controls
-    // --------------------------------------------------------
-
     INITCOMMONCONTROLSEX controls{};
 
     controls.dwSize =
@@ -843,7 +1037,6 @@ int WINAPI WinMain(
     // --------------------------------------------------------
 
     MSG message{};
-
 
     while (
         GetMessageW(
