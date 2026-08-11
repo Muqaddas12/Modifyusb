@@ -165,7 +165,7 @@ Contains:
 Clone the repository:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/UsbPortToggle.git
+git clone https://github.com/Muqaddas12/UsbPortToggle.git
 ```
 
 Enter the project directory:
