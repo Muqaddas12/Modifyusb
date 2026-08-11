@@ -1,0 +1,3 @@
+D:/Modifyusb/build/CMakeFiles/UsbPortToggle.dir
+D:/Modifyusb/build/CMakeFiles/edit_cache.dir
+D:/Modifyusb/build/CMakeFiles/rebuild_cache.dir
