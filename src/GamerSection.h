@@ -2,14 +2,22 @@
 
 #include <windows.h>
 
-// Create the Gamer Section UI
+// Creates the Gamer section as a child of the main window.
 bool GamerSection_Create(HWND parent);
 
-// Show the Gamer Section
-void GamerSection_Show();
+// Shows or hides the Gamer section.
+void GamerSection_Show(bool show);
 
-// Hide the Gamer Section
-void GamerSection_Hide();
+// Refreshes the controller list immediately.
+void GamerSection_Refresh();
 
-// Resize the Gamer Section
-void GamerSection_Resize(int width, int height);
+// Changes the label used for SDL enumeration. For example,
+// GamerSection_SetSdlEnumeration("Pad-", 1) displays Pad-1, Pad-2, ...
+// for the connected controllers.
+void GamerSection_SetSdlEnumeration(const char* prefix, int firstIndex);
+
+// Resizes the Gamer section to the supplied client rectangle.
+void GamerSection_Resize(int x, int y, int width, int height);
+
+// Destroys the Gamer section.
+void GamerSection_Destroy();

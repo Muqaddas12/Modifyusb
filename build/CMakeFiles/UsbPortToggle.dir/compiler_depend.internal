@@ -56,11 +56,93 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/avxvnniintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/bmi2intrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/bmiintrin.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/algorithm
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward/binders.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bit
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/algorithmfwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/alloc_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/allocator.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.tcc
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/char_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/charconv.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/concept_check.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/cpp_type_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/cxxabi_forced.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/enable_special_members.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/erase_if.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/exception.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/exception_defines.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/functional_hash.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hash_bytes.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable_policy.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/invoke.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/localefwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/memory_resource.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/memoryfwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/move.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_allocator.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_except.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_throw.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/node_handle.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/ostream_insert.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/postypes.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/predefined_ops.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/ptr_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/range_access.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/requires_hosted.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/std_abs.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throw.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throwfwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algo.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algobase.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_construct.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_function.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_heap.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_funcs.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_types.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_pair.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/string_view.tcc
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stringfwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uniform_int_dist.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/unordered_map.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator_args.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/utility.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/version.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cctype
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cerrno
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/clocale
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/concepts
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstddef
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdio
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdlib
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cwchar
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/assertions.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/debug.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/aligned_buffer.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/alloc_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/numeric_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/string_conversions.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/type_traits.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/initializer_list
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/iosfwd
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/new
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_algorithm_defs.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/pstl_config.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stdlib.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/string
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/string_view
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/tuple
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/type_traits
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/unordered_map
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/c++allocator.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/c++locale.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/cetintrin.h
@@ -69,6 +151,7 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/clwbintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/clzerointrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/cmpccxaddintrin.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/cpuid.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/emmintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/enqcmdintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/f16cintrin.h
@@ -108,6 +191,7 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/smmintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/stdarg.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/stddef.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/stdint.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/syslimits.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/tbmintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/tmmintrin.h
@@ -131,7 +215,9 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/_bsd_types.h
  C:/mingw64/x86_64-w64-mingw32/include/_mingw.h
  C:/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h
+ C:/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h
  C:/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h
+ C:/mingw64/x86_64-w64-mingw32/include/_mingw_stat64.h
  C:/mingw64/x86_64-w64-mingw32/include/_mingw_stdarg.h
  C:/mingw64/x86_64-w64-mingw32/include/_mingw_unicode.h
  C:/mingw64/x86_64-w64-mingw32/include/_timeval.h
@@ -143,12 +229,16 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/cderr.h
  C:/mingw64/x86_64-w64-mingw32/include/cguid.h
  C:/mingw64/x86_64-w64-mingw32/include/combaseapi.h
+ C:/mingw64/x86_64-w64-mingw32/include/commctrl.h
  C:/mingw64/x86_64-w64-mingw32/include/commdlg.h
  C:/mingw64/x86_64-w64-mingw32/include/concurrencysal.h
  C:/mingw64/x86_64-w64-mingw32/include/consoleapi.h
  C:/mingw64/x86_64-w64-mingw32/include/consoleapi2.h
  C:/mingw64/x86_64-w64-mingw32/include/consoleapi3.h
  C:/mingw64/x86_64-w64-mingw32/include/corecrt.h
+ C:/mingw64/x86_64-w64-mingw32/include/corecrt_startup.h
+ C:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h
+ C:/mingw64/x86_64-w64-mingw32/include/corecrt_wconio.h
  C:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h
  C:/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h
  C:/mingw64/x86_64-w64-mingw32/include/crtdefs.h
@@ -172,12 +262,14 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/imm.h
  C:/mingw64/x86_64-w64-mingw32/include/inaddr.h
  C:/mingw64/x86_64-w64-mingw32/include/interlockedapi.h
+ C:/mingw64/x86_64-w64-mingw32/include/intrin.h
  C:/mingw64/x86_64-w64-mingw32/include/ioapiset.h
  C:/mingw64/x86_64-w64-mingw32/include/jobapi.h
  C:/mingw64/x86_64-w64-mingw32/include/joystickapi.h
  C:/mingw64/x86_64-w64-mingw32/include/ktmtypes.h
  C:/mingw64/x86_64-w64-mingw32/include/libloaderapi.h
  C:/mingw64/x86_64-w64-mingw32/include/limits.h
+ C:/mingw64/x86_64-w64-mingw32/include/locale.h
  C:/mingw64/x86_64-w64-mingw32/include/lzexpand.h
  C:/mingw64/x86_64-w64-mingw32/include/malloc.h
  C:/mingw64/x86_64-w64-mingw32/include/mciapi.h
@@ -204,6 +296,7 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/oleidl.h
  C:/mingw64/x86_64-w64-mingw32/include/playsoundapi.h
  C:/mingw64/x86_64-w64-mingw32/include/poppack.h
+ C:/mingw64/x86_64-w64-mingw32/include/process.h
  C:/mingw64/x86_64-w64-mingw32/include/processenv.h
  C:/mingw64/x86_64-w64-mingw32/include/processthreadsapi.h
  C:/mingw64/x86_64-w64-mingw32/include/processtopologyapi.h
@@ -235,21 +328,29 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/rpcsal.h
  C:/mingw64/x86_64-w64-mingw32/include/sal.h
  C:/mingw64/x86_64-w64-mingw32/include/sdkddkver.h
+ C:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h
  C:/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h
  C:/mingw64/x86_64-w64-mingw32/include/sec_api/stralign_s.h
  C:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h
+ C:/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h
+ C:/mingw64/x86_64-w64-mingw32/include/sec_api/wconio_s.h
  C:/mingw64/x86_64-w64-mingw32/include/securityappcontainer.h
  C:/mingw64/x86_64-w64-mingw32/include/securitybaseapi.h
  C:/mingw64/x86_64-w64-mingw32/include/servprov.h
+ C:/mingw64/x86_64-w64-mingw32/include/setjmp.h
  C:/mingw64/x86_64-w64-mingw32/include/shellapi.h
  C:/mingw64/x86_64-w64-mingw32/include/specstrings.h
  C:/mingw64/x86_64-w64-mingw32/include/stdarg.h
  C:/mingw64/x86_64-w64-mingw32/include/stddef.h
+ C:/mingw64/x86_64-w64-mingw32/include/stdint.h
+ C:/mingw64/x86_64-w64-mingw32/include/stdio.h
  C:/mingw64/x86_64-w64-mingw32/include/stdlib.h
  C:/mingw64/x86_64-w64-mingw32/include/stralign.h
  C:/mingw64/x86_64-w64-mingw32/include/string.h
  C:/mingw64/x86_64-w64-mingw32/include/stringapiset.h
+ C:/mingw64/x86_64-w64-mingw32/include/swprintf.inl
  C:/mingw64/x86_64-w64-mingw32/include/synchapi.h
+ C:/mingw64/x86_64-w64-mingw32/include/sys/types.h
  C:/mingw64/x86_64-w64-mingw32/include/sysinfoapi.h
  C:/mingw64/x86_64-w64-mingw32/include/systemtopologyapi.h
  C:/mingw64/x86_64-w64-mingw32/include/threadpoolapiset.h
@@ -263,6 +364,7 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/utilapiset.h
  C:/mingw64/x86_64-w64-mingw32/include/vadefs.h
  C:/mingw64/x86_64-w64-mingw32/include/virtdisk.h
+ C:/mingw64/x86_64-w64-mingw32/include/wchar.h
  C:/mingw64/x86_64-w64-mingw32/include/winapifamily.h
  C:/mingw64/x86_64-w64-mingw32/include/winbase.h
  C:/mingw64/x86_64-w64-mingw32/include/wincon.h
@@ -290,6 +392,66 @@ CMakeFiles/UsbPortToggle.dir/src/GamerSection.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/wow64apiset.h
  C:/mingw64/x86_64-w64-mingw32/include/wtypes.h
  C:/mingw64/x86_64-w64-mingw32/include/wtypesbase.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_assert.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_asyncio.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_atomic.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_audio.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_begin_code.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_bits.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_blendmode.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_camera.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_clipboard.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_close_code.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_cpuinfo.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_dialog.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_dlopennote.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_endian.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_error.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_events.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_filesystem.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_gamepad.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_gpu.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_guid.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_haptic.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_hidapi.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_hints.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_init.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_iostream.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_joystick.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_keyboard.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_keycode.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_loadso.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_locale.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_log.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_messagebox.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_metal.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_misc.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_mouse.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_mutex.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_oldnames.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_pen.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_pixels.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_platform.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_platform_defines.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_power.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_process.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_properties.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_rect.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_render.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_scancode.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_sensor.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_stdinc.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_storage.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_surface.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_system.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_thread.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_time.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_timer.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_touch.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_tray.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_version.h
+ D:/Modifyusb/SDL3/include/SDL3/SDL_video.h
  D:/Modifyusb/src/GamerSection.h
 
 CMakeFiles/UsbPortToggle.dir/src/UsbDeviceManager.cpp.obj
@@ -737,8 +899,10 @@ CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/avxvnniintrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/bmi2intrin.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/bmiintrin.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/algorithm
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward/binders.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bit
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/algorithmfwd.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/alloc_traits.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/allocator.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.h
@@ -770,18 +934,22 @@ CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/std_abs.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throw.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throwfwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algo.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algobase.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_bvector.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_construct.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_function.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_heap.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_funcs.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_types.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_pair.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_uninitialized.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_vector.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/string_view.tcc
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stringfwd.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uniform_int_dist.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator_args.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/utility.h
@@ -804,6 +972,8 @@ CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/initializer_list
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/iosfwd
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/new
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_algorithm_defs.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/pstl_config.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stdlib.h
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/string
@@ -1055,5 +1225,6 @@ CMakeFiles/UsbPortToggle.dir/src/main.cpp.obj
  C:/mingw64/x86_64-w64-mingw32/include/wow64apiset.h
  C:/mingw64/x86_64-w64-mingw32/include/wtypes.h
  C:/mingw64/x86_64-w64-mingw32/include/wtypesbase.h
+ D:/Modifyusb/src/GamerSection.h
  D:/Modifyusb/src/UsbDeviceManager.h
 
